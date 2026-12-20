@@ -3,7 +3,6 @@
 A console-based **E-Classroom Management System** built in C++ that simulates core academic, administrative, and library workflows for students and teachers. The application demonstrates practical implementations of fundamental data structures—including **n-ary trees, linked lists, stacks, queues, maps, sets, and vectors**—within an interactive CLI environment.
 
 ---
-
 ## Key Features
 
 ### Student Portal
